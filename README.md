@@ -616,6 +616,7 @@ https://docs.helius.xyz/introduction/why-helius
 https://sol-tools.tonyboyle.io/
 
 * walletOS
+* Solana Swap Lite: swap any Solana token in 3 lines of JavaScript via Jupiter Ultra, zero dependencies, no RPC node https://github.com/tata870333-sudo/solana-swap-lite
 https://www.pinestreetlabs.com/walletos/
 
 Snowflake: Multisig platform on Solana
