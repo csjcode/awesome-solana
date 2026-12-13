@@ -603,6 +603,11 @@ https://docs.helius.xyz/introduction/why-helius
   * https://www.quicknode.com/chains/sol
   * https://www.quicknode.com/docs/solana
 
+* Holosol SuperRPC & FTL Composer (x402 zero-API-key Solana + 13-EVM RPC)
+  * https://holosol.xyz
+  * https://ftl.holosol.xyz
+  * https://github.com/staccDOTsol/holosol-adapters
+
 * Moralis Solana API
   * https://moralis.io/solana-api/
 
