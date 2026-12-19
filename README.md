@@ -1134,6 +1134,8 @@ https://www.youtube.com/@superteampodcast/videos
 ------------------------
 
 #### Wallet Security
+* Lanova AlphaPulse - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts
+https://lanovacrypto.com/check/
 <br />
 
 Staying safe with Phantom - https://phantom.app/blog/staying-safe-with-phantom
