@@ -98,6 +98,9 @@ https://spl-token-faucet.com/
 Sol Faucet
 https://solfaucet.com/
 
+faucets.dev - No-signup Solana Devnet SOL faucet
+https://faucets.dev/faucet/solana-devnet
+
 #### [Solana Cookbook](https://solanacookbook.com/)
 * Installation (Web3/Solana)
   https://solanacookbook.com/getting-started/installation.html
