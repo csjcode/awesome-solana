@@ -825,6 +825,9 @@ https://solana.fm/?cluster=mainnet-qn1
   Top Validators by Stake, Skipped Vote etc:
   https://www.validators.app/cluster-stats?locale=en&network=mainnet
 
+  SONDA, where validators run and how they vote
+  https://sonda.network/validators/
+
   Solana Validators List & Staking Statistics:
   https://solanacompass.com/validators/
 
