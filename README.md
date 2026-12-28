@@ -609,6 +609,9 @@ https://docs.helius.xyz/introduction/why-helius
 * Ironforge, simplify Solana
   * https://www.ironforge.cloud/
 
+* FluxRPC - Solana RPC
+  * https://fluxrpc.com
+
 * Solana public RPC endpoints
   * https://github.com/extrnode/rpc-solana-endpoints
 
@@ -1203,6 +1206,9 @@ https://soldev.app/bounties
 
 Bughunting Bounties (via Superteam)
 https://earn.superteam.fun/opportunities/category/bounties
+
+RugCheck - Solana token risk analysis and security scanner for detecting rug pulls, mint/freeze authorities, and liquidity risks
+https://rugcheck.xyz
 
 ------------------------
 ### 🔧 Debugging / Troubleshooting
